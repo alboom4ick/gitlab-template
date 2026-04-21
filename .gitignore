@@ -1,0 +1,17 @@
+# Runtime state — never commit these
+data/
+logs/
+backups/
+
+# GitLab-generated secrets and keys
+config/gitlab-secrets.json
+config/initial_root_password
+config/ssh_host_rsa_key
+config/ssh_host_rsa_key.pub
+config/ssh_host_ecdsa_key
+config/ssh_host_ecdsa_key.pub
+config/ssh_host_ed25519_key
+config/ssh_host_ed25519_key.pub
+
+# Local env overrides
+.env
